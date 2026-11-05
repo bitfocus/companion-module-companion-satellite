@@ -26,9 +26,15 @@
 	"products": ["Satellite API"],
 	"keywords": [],
 	"bonjourQueries": {
-		"bonjour": {
-			"protocol": "tcp",
-			"type": "companion-satellite-tcp"
-		}
+		"bonjour": [
+			{
+				"protocol": "tcp",
+				"type": "comp-sat-tcp"
+			},
+			{
+				"protocol": "tcp",
+				"type": "companion-satellite-tcp"
+			}
+		]
 	}
 }
